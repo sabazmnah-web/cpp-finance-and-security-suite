@@ -1,12 +1,3 @@
-// ============================================================
-//  C++ Mini Projects — All-in-One
-//  1) Calculator            2) Password Generator
-//  3) Password Manager      4) Bank Account Simulator
-//  5) ATM Simulation
-//
-//  Build:  g++ -std=c++17 -O2 mini_projects.cpp -o mini_projects
-//  Run  :  ./mini_projects
-// ============================================================
 #include <iostream>
 #include <string>
 #include <vector>
